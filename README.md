@@ -1,6 +1,6 @@
-![Trestlefield Systems · IT operations and support](banner.svg)
+![Trestle Field Systems · IT operations and support](banner.svg)
 
-**Trestlefield Systems** builds KubeBlackbox for Kubernetes incident investigation and **Tadge**, an AI help desk for small businesses and nonprofits.
+**Trestle Field Systems** builds KubeBlackbox for Kubernetes incident investigation and **Tadge**, an AI help desk for small businesses and nonprofits.
 
 [Company website](https://trestlefieldsystems.com/) · [Engineering notes](https://trestlefieldsystems.com/engineering.html) · [LinkedIn](https://www.linkedin.com/company/trestlefield-systems/)
 
