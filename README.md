@@ -1,4 +1,4 @@
-![Trestle Field Systems · Engineering & Technology](trestle-field-systems.svg)
+![Trestle Field Systems · Engineering & Technology](trestle-field-systems-engineering.svg)
 
 **Trestle Field Systems** is an engineering and technology company specializing in cloud infrastructure, DevSecOps, cybersecurity, site reliability engineering and intelligent IT automation.
 
